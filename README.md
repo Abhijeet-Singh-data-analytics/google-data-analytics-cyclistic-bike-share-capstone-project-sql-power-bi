@@ -101,7 +101,7 @@ The analysis was structured around the following questions:
 
 The project uses Cyclistic/Divvy historical trip data provided through the public Divvy trip-data source and made available by **Motivate International Inc.** under its data license.
 
-- **Trip data index:** https://divvy-tripdata.s3.amazonaws.com/index.html
+- **Trip data source:** https://divvy-tripdata.s3.amazonaws.com/index.html
 - **Data license:** https://divvybikes.com/data-license-agreement
 
 ### Data Coverage
