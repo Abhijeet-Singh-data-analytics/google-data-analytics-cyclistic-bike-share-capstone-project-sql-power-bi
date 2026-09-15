@@ -1,4 +1,4 @@
-# 🚴 Cyclistic Bike-Share Analysis
+# 🚴 Cyclistic Bike-Share Analysis Capstone Project
 
 > **Google Data Analytics Capstone Project:** An end-to-end analysis of Cyclistic bike-share trip data to understand how **annual members and casual riders use the service differently** and identify data-driven opportunities to increase casual-to-member conversion.
 
@@ -11,7 +11,7 @@
 
 ## 🧭 Quick Navigation
 
-[Overview](#-overview) · [Problem Statement](#-problem-statement) · [Dataset](#-dataset) · [Tools](#-tools--technologies) · [Methodology](#-methodology) · [Dashboard](#-dashboard--output) · [Key Insights](#-key-insights) · [Recommendations](#-business-recommendations) · [How to Run](#-how-to-run--reproduce-the-project) · [Repository Structure](#-recommended-repository-structure) · [Future Work](#-future-work)
+[Overview](#overview) · [Problem Statement](#problem-statement) · [Dataset](#dataset) · [Tools](#tools-technologies) · [Methodology](#methodology) · [Dashboard](#dashboard-output) · [Key Insights](#key-insights) · [Recommendations](#business-recommendations) · [How to Run](#how-to-run) · [Repository Structure](#repository-structure) · [Future Work](#future-work)
 
 ---
 
@@ -32,6 +32,7 @@
 
 ---
 
+<a name="overview"></a>
 ## 📖 Overview
 
 Cyclistic is a fictional bike-share company used in the Google Data Analytics case study. The central business question is whether **casual riders and annual members use Cyclistic bikes differently**.
@@ -462,21 +463,50 @@ Install or have access to:
 - **pgAdmin / PostgreSQL client**
 - **Microsoft Power BI Desktop**
 
+
+
 ### Step 1 — Obtain the Raw Data
 
 Download the 12 monthly Cyclistic/Divvy trip-data CSV files covering **December 2024 through November 2025** from:
 
 https://divvy-tripdata.s3.amazonaws.com/index.html
 
-### Step 2 — Load the Monthly Data into PostgreSQL
 
-Import each monthly file/table into PostgreSQL.
+### Step 2 — Create the PostgreSQL Database and Import the Monthly Data
+
+I created a dedicated PostgreSQL database for the Cyclistic project:
+
+```text
+Cyclistic_Bike_Rides
+```
+
+Inside this database, I created separate PostgreSQL tables for each of the 12 monthly CSV files and imported the corresponding trip data into them.
+
+The 12 monthly tables were:
+
+```text
+trips_2024_12
+trips_2025_01
+trips_2025_02
+trips_2025_03
+trips_2025_04
+trips_2025_05
+trips_2025_06
+trips_2025_07
+trips_2025_08
+trips_2025_09
+trips_2025_10
+trips_2025_11
+```
+
 
 ### Step 3 — Combine the Monthly Tables
 
-Use `UNION ALL` to merge the 12 monthly tables into:
+After creating and importing all 12 monthly tables, I used `UNION ALL` to combine the complete **December 2024–November 2025** trip data into a single consolidated table.
 
-```sql
+The combined table was created as:
+
+```text
 2025_Trips_Combined_Data
 ```
 
@@ -485,6 +515,8 @@ The combined raw dataset contains:
 ```text
 5,590,832 rows × 13 columns
 ```
+
+
 
 ### Step 4 — Validate the Data Structure
 
