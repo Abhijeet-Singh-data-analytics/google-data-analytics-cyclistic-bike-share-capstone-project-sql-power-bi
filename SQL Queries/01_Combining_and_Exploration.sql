@@ -55,8 +55,6 @@ from public."2025_Trips_Combined_Data"
 
 -- checking data type -- 
 
-
-
 SELECT column_name, data_type
 FROM information_schema.columns
 WHERE table_name = '2025_Trips_Combined_Data';
