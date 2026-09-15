@@ -2,11 +2,6 @@
 
 
 
-select * 
-from public."2025_Trips_Combined_Data"
-
-
-
 -- Combining all 12 months Cyclistic Trips Data --
 
 CREATE TABLE IF NOT EXISTS "2025_Trips_Combined_Data" AS
@@ -45,6 +40,17 @@ from public.trips_2025_10
 Union All
 select * 
 from public.trips_2025_11;
+
+
+
+
+--- Checking newly created combined table  ---- 
+
+select * 
+from public."2025_Trips_Combined_Data"
+
+
+
 
 
 -- checking data type -- 
