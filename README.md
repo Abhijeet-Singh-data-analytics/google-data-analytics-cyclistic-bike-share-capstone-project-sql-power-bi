@@ -43,6 +43,7 @@ The objective is not simply to describe ride activity, but to translate rider be
 
 ---
 
+<a name="problem-statement"></a>
 ## 🎯 Problem Statement
 
 ### Business Task
@@ -93,6 +94,7 @@ The analysis was structured around the following questions:
 
 ---
 
+<a name="dataset"></a>
 ## 📂 Dataset
 
 ### Data Source
@@ -131,6 +133,7 @@ The source was considered appropriate for this analysis because it is:
 
 ---
 
+<a name="tools-technologies"></a>
 ## 🛠️ Tools & Technologies
 
 | Tool / Technology | Purpose |
@@ -144,6 +147,7 @@ The source was considered appropriate for this analysis because it is:
 
 ---
 
+<a name="methodology"></a>
 ## 🔄 Methodology
 
 The project follows the **Ask → Prepare → Process → Analyze → Share → Act** workflow from the Google Data Analytics framework.
@@ -294,6 +298,8 @@ The observed behavioral differences were translated into marketing recommendatio
 
 ---
 
+
+<a name="dashboard-output"></a>
 ## 📊 Dashboard / Output
 
 ### Interactive Power BI Dashboard
@@ -358,6 +364,7 @@ A `SWITCH`-based calculated column was also used to group rides into duration ba
 
 ---
 
+<a name="key-insights"></a>
 ## 🔍 Key Insights
 
 ### 1. Member vs. Casual Rider Mix
@@ -421,6 +428,8 @@ This geographic difference further supports the distinction between **leisure-or
 
 ---
 
+
+<a name="business-recommendations"></a>
 ## 💡 Business Recommendations
 
 ### 1. Introduce Weekend-Focused Membership Discounts
@@ -441,6 +450,7 @@ Marketing can highlight the convenience and potential long-term value of annual 
 
 ---
 
+
 ## 📈 Results & Conclusion
 
 The analysis identifies a clear behavioral distinction between the two rider groups:
@@ -453,6 +463,7 @@ The Power BI dashboard makes these differences easy to explore through interacti
 
 ---
 
+<a name="how-to-run"></a>
 ## ▶️ How to Run / Reproduce the Project
 
 ### Prerequisites
@@ -576,6 +587,7 @@ Use the dashboard to compare member and casual behavior and translate the result
 
 ---
 
+<a name="repository-structure"></a>
 ## 📁 Recommended Repository Structure
 
 ```text
@@ -635,6 +647,8 @@ The project demonstrates practical skills in:
 
 ---
 
+
+<a name="future-work"></a>
 ## 🔮 Future Work
 
 Potential extensions of this analysis include:
@@ -649,6 +663,7 @@ Potential extensions of this analysis include:
 These extensions would move the project from descriptive analysis toward **predictive and decision-oriented analytics**.
 
 ---
+
 
 ## 👤 Author & Contact
 
