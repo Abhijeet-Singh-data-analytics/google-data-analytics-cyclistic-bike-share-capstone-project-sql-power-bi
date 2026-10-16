@@ -358,7 +358,7 @@ A `SWITCH`-based calculated column was also used to group rides into duration ba
 ### Project Files
 
 - **Final cleaned dataset (~900 MB):** [Google Drive – Cleaned Cyclistic Dataset](https://drive.google.com/file/d/1UWzsETQzfhujBkxaeDiulgJXj3mQb_q9/view?usp=sharing)
-- **Original Power BI report:** [Google Drive – Power BI Dashboard & Visualizations](https://drive.google.com/file/d/14neP6KXuaOkVmgfhse-KKvNRiGJnKu0f/view?usp=drive_link)
+- **Original Power BI report:** [Google Drive – Power BI Dashboard & Visualizations](https://drive.google.com/file/d/1EhTfliH65ODPrrIYYZ_e7wwUhWoJcu8A/view?usp=drive_link)
 
 > **Repository note:** A ~900 MB cleaned CSV may be better stored externally rather than committed directly to a standard Git repository. Keep the README and analytical code in GitHub, and provide the dataset through the documented external link.
 
@@ -621,7 +621,7 @@ Cyclistic-Bike-Share-Analysis/
 ## 📚 Documentation & Supporting Resources
 
 - **Final cleaned dataset:** [Google Drive](https://drive.google.com/file/d/1UWzsETQzfhujBkxaeDiulgJXj3mQb_q9/view?usp=sharing)
-- **Power BI `.pbix` report:** [Google Drive](https://drive.google.com/file/d/14neP6KXuaOkVmgfhse-KKvNRiGJnKu0f/view?usp=drive_link)
+- **Power BI `.pbix` report:** [Google Drive](https://drive.google.com/file/d/1EhTfliH65ODPrrIYYZ_e7wwUhWoJcu8A/view?usp=drive_link)
 - **Original trip-data source:** https://divvy-tripdata.s3.amazonaws.com/index.html
 - **Data license:** https://divvybikes.com/data-license-agreement
 
