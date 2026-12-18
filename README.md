@@ -664,15 +664,15 @@ These extensions would move the project from descriptive analysis toward **predi
 
 ---
 
-
 ## 👤 Author & Contact
 
-**Abhijeet Singh.**  
-Data Analytics | SQL | Power BI | Google BigQuery | Financial & Business Analytics 
+**Abhijeet Singh**
 
-- **GitHub:** [Add GitHub Profile Link]
-- **Portfolio:** [Add Portfolio / Notion Link]
-- **Email:** [Add Professional Email]
+Data Analytics | SQL | Python | Power BI | Google BigQuery | Business Analytics
+
+- **GitHub:** [Abhijeet-Singh-data-analytics](https://github.com/Abhijeet-Singh-data-analytics)
+- **Portfolio:** [Professional Portfolio](https://overjoyed-rifle-e18.notion.site/Professional-PORTFOLIO-98290254d3fb83668b1f0131ebc430a1?pvs=74)
+- **Email:** [abhijeetsingh7564256@gmail.com](mailto:abhijeetsingh7564256@gmail.com)
 
 ---
 
