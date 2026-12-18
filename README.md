@@ -9,6 +9,20 @@
 
 > **Primary objective:** Turn 12 months of raw trip records into a cleaned analytical dataset, behavioral insights, an interactive Power BI dashboard, and actionable membership-growth recommendations.
 
+---
+
+<a name="project-timeline"></a>
+## 📅 Project Work & Repository Timeline
+
+- **Project Execution:** December 2025 – January 2026
+- **Work Completed:** Consolidated 12 monthly CSV datasets in PostgreSQL; performed data profiling, validation, SQL-based cleaning, transformation and feature engineering. Prepared 3,696,496 cleaned records and developed an interactive Power BI dashboard with KPI measures and visualizations.
+- **GitHub Publication:** September – October 2026. Organized and uploaded completed SQL scripts, supporting project files and documentation to the repository.
+
+> **Note:** The analysis covers December 2024 – November 2025. These dates represent the historical data period, not the project execution period.
+
+---
+
+
 ## 🧭 Quick Navigation
 
 [Overview](#overview) · [Problem Statement](#problem-statement) · [Dataset](#dataset) · [Tools](#tools-technologies) · [Methodology](#methodology) · [Dashboard](#dashboard-output) · [Key Insights](#key-insights) · [Recommendations](#business-recommendations) · [How to Run](#how-to-run) · [Repository Structure](#repository-structure) · [Future Work](#future-work)
