@@ -14,7 +14,7 @@
 <a name="project-timeline"></a>
 ## 📅 Project Work & Repository Timeline
 
-- **Project Execution:** December 2025 – January 2026
+- **Project Execution & Completion:** December 2025 – January 2026
 - **Work Completed:** Consolidated 12 monthly CSV datasets in PostgreSQL; performed data profiling, validation, SQL-based cleaning, transformation and feature engineering. Prepared 3,696,496 cleaned records and developed an interactive Power BI dashboard with KPI measures and visualizations.
 - **GitHub Publication:** September – October 2026. Organized and uploaded completed SQL scripts, supporting project files and documentation to the repository.
 
